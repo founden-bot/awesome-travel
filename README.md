@@ -150,6 +150,7 @@ A curated list of awesome travel resources to help you build the next travel app
 | TourScanner  | Tours and Activities API | [Go!](https://tourscanner.ai/docs) |
 | Viator       | Tours API       | [Go!](https://docs.viator.com/partner-api/merchant/technical/) |
 | Mappu | Free audio guides to 1,000+ landmarks and self-guided walks in 8 languages, plus a day-by-day trip planner. Remote MCP server, free, no key. | [Go!](https://www.mappu.ai/assistants) |
+| Far Out | Open CC BY 4.0 dataset (CSV, JSON, GeoJSON) and no-key REST + MCP server covering 170 multi-day expedition routes (permits, elevations, best months) and 661 verified adventure experiences across 92 countries. | [Go!](https://farout.now/data) |
 
 ### Currencies
 
